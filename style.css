@@ -1,0 +1,15 @@
+@charset "UTF-8";
+body{
+    background-color: rgb(211, 196, 224);
+    text-align: center;
+    margin-top: 25%;
+}
+div{
+    font-size: 4em;
+}
+button{
+    font-size: 2em;
+}
+button:hover{
+    background-color: rgb(162, 0, 255);
+}
